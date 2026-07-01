@@ -3,7 +3,7 @@
 [npm](https://www.npmjs.com/package/postcss-auto-layer)
 [license](./LICENSE)
 
-A [PostCSS](https://postcss.org/) plugin that automatically wraps CSS in `[@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer)` based on the file path.
+A [PostCSS](https://postcss.org/) plugin that automatically wraps CSS in [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer) based on the file path.
 
 ## Why
 

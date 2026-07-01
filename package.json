@@ -1,0 +1,59 @@
+{
+  "name": "postcss-auto-layer",
+  "version": "0.1.0",
+  "description": "PostCSS plugin that automatically wraps CSS in @layer based on the file path",
+  "keywords": [
+    "postcss",
+    "postcss-plugin",
+    "css-layers",
+    "cascade-layers",
+    "layer",
+    "auto-layer"
+  ],
+  "license": "MIT",
+  "author": "quans-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quans-studio/postcss-auto-layer"
+  },
+  "homepage": "https://github.com/quans-studio/postcss-auto-layer#readme",
+  "bugs": {
+    "url": "https://github.com/quans-studio/postcss-auto-layer/issues"
+  },
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "type-check": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "postcss": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "postcss": "^8.4.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}

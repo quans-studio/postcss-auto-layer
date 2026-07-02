@@ -9,4 +9,11 @@ export default defineConfig({
   minify: false,
   silent: false,
   external: ["postcss"],
+  esbuildOptions(options, context) {
+    if (context.format === "cjs") {
+      options.footer = {
+        js: "module.exports = module.exports.default;",
+      };
+    }
+  },
 });

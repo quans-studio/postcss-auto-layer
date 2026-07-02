@@ -64,22 +64,19 @@ export default defineConfig({
 ```js
 // postcss.config.mjs
 const config = {
-  plugins: [
-    [
-      "postcss-auto-layer",
-      {
-        layers: [
-          "app",
-          "layouts",
-          "views",
-          "widgets",
-          "features",
-          "entities",
-          "shared",
-        ],
-      },
-    ],
-  ],
+  plugins: {
+    "postcss-auto-layer": {
+      layers: [
+        "app",
+        "layouts",
+        "views",
+        "widgets",
+        "features",
+        "entities",
+        "shared",
+      ],
+    },
+  },
 };
 
 export default config;
